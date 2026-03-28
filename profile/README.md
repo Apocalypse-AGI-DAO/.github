@@ -1,3 +1,5 @@
+[中文](README.md) | [English](README.en.md) | [日本語](README.ja.md) | [한국어](README.ko.md) | [Español](README.es.md) | [Français](README.fr.md) | [Русский](README.ru.md)
+
 # Apocalypse AGI DAO
 
 ### 人类最后的火种 — The Last Spark of Humanity
